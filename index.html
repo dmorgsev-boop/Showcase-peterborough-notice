@@ -224,3 +224,1308 @@
   .btn-outline-light {
     background: rgba(0,0,0,0.28);
     border: 1px solid rgba(255,255,255,0.45);
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 10px 14px;
+    border-radius: 6px;
+  }
+  .closure-details {
+    display: none;
+    margin-top: 14px;
+    padding: 12px 14px;
+    background: rgba(0,0,0,0.32);
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.18);
+    font-size: 13px;
+    color: #FCE8EE;
+  }
+  .closure-details.open { display: block; }
+  .closure-details ul { margin-left: 18px; margin-top: 6px; }
+  .closure-details li { margin-bottom: 4px; }
+
+  /* HERO / AVENGERS DOOMSDAY FEATURED SPOTLIGHT */
+  .featured-hero {
+    background: linear-gradient(180deg, #161BB8 0%, #111594 65%, #0D106B 100%);
+    padding: 22px 16px 26px 16px;
+  }
+  .featured-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    align-items: center;
+  }
+  .featured-kicker {
+    display: inline-block;
+    background: rgba(18, 168, 224, 0.18);
+    border: 1px solid rgba(18, 168, 224, 0.55);
+    color: #7CE0FF;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  .movie-hero-title {
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+  .meta-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .bbfc-12a {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    border-radius: 50%;
+    background: var(--sc-orange-12a);
+    border: 2px solid #FFFFFF;
+    color: #FFFFFF;
+    font-weight: 900;
+    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.35);
+  }
+  .meta-text {
+    font-size: 13px;
+    color: #E3E8FF;
+    line-height: 1.4;
+  }
+  .hero-synopsis {
+    font-size: 15px;
+    color: #FFFFFF;
+    line-height: 1.55;
+    margin-bottom: 18px;
+    max-width: 580px;
+  }
+  .hero-still-card {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #08120C;
+    border: 1px solid rgba(255,255,255,0.18);
+    box-shadow: 0 14px 32px rgba(0,0,0,0.45);
+    aspect-ratio: 4 / 3;
+    max-width: 520px;
+    width: 100%;
+  }
+  .hero-still-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .play-square-btn {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background: var(--sc-cyan);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.45);
+    transition: background 0.15s ease, transform 0.15s ease;
+  }
+  .play-square-btn:hover {
+    background: var(--sc-cyan-hover);
+    transform: scale(1.04);
+  }
+
+  /* SHOWTIMES PANEL */
+  .showtimes-box {
+    background: rgba(7, 10, 62, 0.72);
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 12px;
+    padding: 16px;
+    margin-top: 16px;
+  }
+  .showtimes-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .showtimes-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #FFFFFF;
+  }
+  .showtimes-label span {
+    color: #5CE1FF;
+  }
+  .shut-note {
+    font-size: 12px;
+    color: #FFD166;
+    font-weight: 600;
+  }
+  .time-pills {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  .time-pill {
+    background: rgba(22, 27, 184, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 8px;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #FFFFFF;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+  .time-pill:hover {
+    background: var(--sc-cyan);
+    border-color: var(--sc-cyan);
+    color: #04103A;
+  }
+  .time-pill small {
+    font-size: 11px;
+    font-weight: 600;
+    opacity: 0.9;
+  }
+  .cta-circle-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
+  }
+  .cta-circle-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #FFFFFF;
+  }
+  .cyan-circle {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--sc-cyan);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .underline-link {
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    color: #FFFFFF;
+  }
+  .underline-link:hover { color: #7CE0FF; }
+
+  /* VENUE DETAILS BLOCK (PETERBOROUGH) */
+  .venue-section {
+    background: var(--sc-navy);
+    padding: 24px 16px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .venue-name {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 10px;
+  }
+  .venue-address {
+    font-size: 15px;
+    color: #E3E8FF;
+    line-height: 1.55;
+    margin-bottom: 14px;
+  }
+  .venue-phone-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 14px;
+  }
+  .venue-links {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+  }
+
+  /* PROMO BANNER (£30 FAMILY TICKET) */
+  .promo-section {
+    background: var(--sc-cobalt-mid);
+    padding: 24px 16px;
+  }
+  .family-promo-card {
+    background: linear-gradient(135deg, #1E90FF 0%, #56CCF2 55%, #2F80ED 100%);
+    border-radius: 14px;
+    padding: 22px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.3);
+    max-width: 560px;
+    margin: 0 auto 14px auto;
+  }
+  .promo-badge-30 {
+    display: inline-block;
+    background: #F2C94C;
+    color: #1A1A1A;
+    font-size: 28px;
+    font-weight: 900;
+    padding: 2px 14px;
+    border-radius: 8px;
+    transform: rotate(-3deg);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+  }
+  .promo-stack {
+    display: block;
+    font-size: 22px;
+    font-weight: 900;
+    color: #FFFFFF;
+    text-shadow: 0 2px 6px rgba(13, 16, 107, 0.55);
+    margin-top: 4px;
+    letter-spacing: 0.03em;
+  }
+  .promo-sub {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-top: 10px;
+    color: #FFFFFF;
+  }
+  .promo-heading {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 800;
+  }
+
+  /* CAROUSEL SECTIONS (PRE-BOOK & NOW SHOWING) */
+  .carousel-section {
+    background: var(--sc-navy);
+    padding: 26px 16px 10px 16px;
+  }
+  .section-heading {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 18px;
+  }
+  .poster-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  .poster-card {
+    display: flex;
+    flex-direction: column;
+  }
+  .poster-thumb {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    aspect-ratio: 2 / 3;
+    background: #090C4A;
+    margin-bottom: 8px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.35);
+  }
+  .poster-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .poster-play-mini {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 32px;
+    height: 32px;
+    border-radius: 7px;
+    background: var(--sc-cyan);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.4);
+  }
+  .poster-title {
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 3px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .poster-status {
+    font-size: 12px;
+    color: #DCE3FF;
+  }
+
+  /* SAVER MONDAYS */
+  .saver-section {
+    background: linear-gradient(180deg, #161BB8 0%, #0D106B 100%);
+    padding: 28px 16px;
+    margin-top: 20px;
+  }
+  .saver-title {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 8px;
+  }
+  .saver-copy {
+    font-size: 15px;
+    color: #E5EAFF;
+    margin-bottom: 18px;
+  }
+  .btn-learn-more {
+    display: inline-block;
+    border: 2px solid #FFFFFF;
+    border-radius: 6px;
+    padding: 12px 26px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #FFFFFF;
+  }
+  .btn-learn-more:hover {
+    background: #FFFFFF;
+    color: var(--sc-navy);
+  }
+
+  /* FOOTER */
+  .site-footer {
+    background: #070942;
+    padding: 28px 16px 38px 16px;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    font-size: 12px;
+    color: #B8C4F0;
+  }
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 14px 0;
+  }
+
+  /* MODALS & DRAWER */
+  .modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 4, 24, 0.84);
+    z-index: 100;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .modal-backdrop.active { display: flex; }
+  .modal-card {
+    background: #0F147A;
+    border: 1px solid rgba(255,255,255,0.24);
+    border-radius: 14px;
+    max-width: 440px;
+    width: 100%;
+    padding: 20px;
+    box-shadow: 0 20px 44px rgba(0,0,0,0.65);
+  }
+  .modal-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .modal-title {
+    font-size: 18px;
+    font-weight: 800;
+  }
+  .close-x {
+    font-size: 22px;
+    line-height: 1;
+    padding: 4px 8px;
+  }
+  .form-group { margin-bottom: 12px; }
+  .form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #DCE3FF;
+  }
+  .form-input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(0,0,0,0.3);
+    color: #FFFFFF;
+    font-size: 14px;
+  }
+  .btn-cyan-full {
+    width: 100%;
+    background: var(--sc-cyan);
+    color: #03103A;
+    font-size: 14px;
+    font-weight: 800;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 6px;
+  }
+  .status-msg {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 6px;
+    background: rgba(39, 174, 96, 0.22);
+    border: 1px solid #27AE60;
+    font-size: 13px;
+    display: none;
+  }
+  .status-msg.show { display: block; }
+
+  @media (min-width: 768px) {
+    .brand-logo svg { width: 210px; max-width: none; }
+    .desktop-nav { display: flex; }
+    .featured-grid { grid-template-columns: 1.15fr 0.85fr; gap: 32px; }
+    .movie-hero-title { font-size: 44px; }
+    .time-pills { grid-template-columns: repeat(4, 1fr); }
+    .poster-grid { gap: 20px; }
+    .poster-title { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- TOP UTILITY BAR -->
+  <div class="top-utility">
+    <div class="container" style="display:flex; justify-content:flex-end;">
+      <div class="cinema-select-wrap">
+        <select id="cinemaSelector" class="cinema-select" aria-label="Select Cinema">
+          <option value="Peterborough" selected>PETERBOROUGH</option>
+          <option value="Leicester">LEICESTER</option>
+          <option value="Nottingham">NOTTINGHAM</option>
+          <option value="Bluewater">BLUEWATER</option>
+          <option value="Derby">DERBY</option>
+          <option value="Leeds">LEEDS</option>
+        </select>
+        <svg class="select-chevron" viewBox="0 0 12 12" fill="none">
+          <path d="M2.5 4.5L6 8L9.5 4.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN PITCH-BLACK HEADER -->
+  <header class="main-header">
+    <div class="header-inner">
+      <a href="#top" class="brand-logo" aria-label="Showcase Cinemas Home">
+        <svg viewBox="0 0 340 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <text x="170" y="27" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="27" letter-spacing="8.5">SHOWCASE</text>
+          <text x="170" y="45" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="11.5" letter-spacing="6.5">CINEMAS</text>
+        </svg>
+      </a>
+
+      <nav class="desktop-nav">
+        <a href="#prebook">What's On</a>
+        <a href="#prebook">Coming Soon</a>
+        <a href="#venue">Cinema Details</a>
+        <a href="#saver">Offers</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" onclick="openModal('searchModal')" aria-label="Search films">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <circle cx="10.5" cy="10.5" r="7" stroke="#FFFFFF" stroke-width="2.4"/>
+            <path d="M16 16L21 21" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+        <a href="#saver" class="insider-badge"><span>INSIDER</span></a>
+
+        <button class="icon-btn" onclick="openModal('menuModal')" aria-label="Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M3 6H21M3 12H21M3 18H21" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CLOSURE NOTIFICATION BANNER -->
+  <section class="closure-banner" role="alert">
+    <div class="container">
+      <div class="alert-pill-row">
+        <span class="alert-tag"><span class="alert-dot"></span> Temporary Venue Closure Notice</span>
+        <span class="alert-dates">Shut Next Week: Mon 14 Dec - Sun 20 Dec 2026</span>
+      </div>
+      <h2 class="closure-title">Important Notice: Showcase Cinema de Lux <span class="js-venue-name">Peterborough</span> is temporarily closed next week (14-20 December)</h2>
+      <p class="closure-copy">
+        We sincerely apologise for the inconvenience caused, but unforeseen circumstances have forced an urgent upgrade to our auditorium and projection systems. As a result, <span class="js-venue-name">Peterborough</span> will be <strong>closed from Monday 14 December through Sunday 20 December 2026</strong> - including the Wednesday 16 December UK release week of <em>Avengers: Doomsday</em>. Doors will reopen as normal on <strong>Monday 21 December 2026</strong>.
+      </p>
+      <div class="closure-actions">
+        <button class="btn-white" onclick="openModal('refundModal')">Manage / Refund Dec 14-20 Tickets</button>
+        <button class="btn-outline-light" onclick="toggleClosureDetails()">Closure Info &#9662;</button>
+      </div>
+      <div id="closureDetails" class="closure-details">
+        <strong>Customer &amp; Booking Information:</strong>
+        <ul>
+          <li>All screenings scheduled between <strong>Mon 14 Dec and Sun 20 Dec 2026</strong> at <span class="js-venue-name">Peterborough</span> are suspended during the urgent upgrade works.</li>
+          <li>Existing ticket holders can claim an automatic 100% refund or transfer to our <strong>Monday 21 December</strong> reopening XPlus screenings above.</li>
+          <li>Nearest alternative venues operating normally next week: <strong>Showcase Cinema de Lux Leicester</strong> and <strong>Nottingham</strong>.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED RELEASE: AVENGERS DOOMSDAY -->
+  <section class="featured-hero" id="top">
+    <div class="container">
+      <div class="featured-grid">
+        <div>
+          <span class="featured-kicker">Featured Release &bull; Reopening Headliner</span>
+          <h1 class="movie-hero-title">Avengers: Doomsday</h1>
+
+          <div class="meta-row">
+            <span class="bbfc-12a">12A</span>
+            <div class="meta-text">
+              <div><strong>2 hr 31 min</strong> &nbsp;&bull;&nbsp; 16/12/2026 &nbsp;&bull;</div>
+              <div>moderate violence, threat, injury detail, language</div>
+            </div>
+          </div>
+
+          <p class="hero-synopsis">
+            Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.
+          </p>
+
+          <!-- REOPENING SHOWTIMES -->
+          <div class="showtimes-box">
+            <div class="showtimes-header">
+              <div class="showtimes-label"><span class="js-venue-name">Peterborough</span> Reopening Screenings &bull; <span>Mon 21 Dec 2026</span></div>
+              <div class="shut-note">(Venue shut 14-20 Dec)</div>
+            </div>
+            <div class="time-pills">
+              <button class="time-pill" onclick="openBooking('11:30', 'XPlus 3D')">11:30 <small>XPlus 3D</small></button>
+              <button class="time-pill" onclick="openBooking('15:00', 'XPlus 3D')">15:00 <small>XPlus 3D</small></button>
+              <button class="time-pill" onclick="openBooking('18:30', 'Recliner')">18:30 <small>Recliner</small></button>
+              <button class="time-pill" onclick="openBooking('21:15', 'XPlus 3D')">21:15 <small>XPlus 3D</small></button>
+            </div>
+            <div class="cta-circle-row">
+              <button class="cta-circle-link" onclick="openBooking('15:00', 'XPlus 3D')">
+                <span class="cyan-circle">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M6 3.5L10.5 8L6 12.5" stroke="#04103A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span>Book Reopening Tickets</span>
+              </button>
+              <button class="underline-link" onclick="openModal('trailerModal')">Watch Trailer</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- STUDIO TEASER STILL -->
+        <div>
+          <div class="hero-still-card">
+            <img id="avengersHeroImg" alt="Avengers: Doomsday Official Teaser Card">
+            <button class="play-square-btn" onclick="openModal('trailerModal')" aria-label="Play Avengers: Doomsday Trailer">
+              <svg width="18" height="20" viewBox="0 0 18 20" fill="none">
+                <path d="M2 1.8L16.2 10L2 18.2V1.8Z" fill="#04103A"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VENUE ADDRESS BLOCK -->
+  <section class="venue-section" id="venue">
+    <div class="container">
+      <h2 class="venue-name js-venue-name">Peterborough</h2>
+      <div class="venue-address" id="venueAddress">
+        Mallory Road, Boon Gate<br>
+        Peterborough, England PE1 5AU
+      </div>
+      <div class="venue-phone-row">
+        <svg width="18" height="22" viewBox="0 0 18 22" fill="none">
+          <rect x="2" y="1.5" width="14" height="19" rx="2" stroke="#FFFFFF" stroke-width="2"/>
+          <circle cx="9" cy="17.5" r="1" fill="#FFFFFF"/>
+        </svg>
+        <span id="venuePhone">0173 3555636</span>
+      </div>
+      <div class="venue-links">
+        <button class="underline-link" onclick="toggleClosureDetails()">Cinema details</button>
+        <a href="#saver" class="underline-link">Offers</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- £30 FAMILY TICKET PROMO -->
+  <section class="promo-section">
+    <div class="container">
+      <div class="family-promo-card">
+        <span class="promo-badge-30">&pound;30</span>
+        <span class="promo-stack">FAMILY<br>TICKET</span>
+        <div class="promo-sub">EVERY DAY, BEFORE 5PM</div>
+      </div>
+      <h3 class="promo-heading">&pound;30 Family Ticket!</h3>
+    </div>
+  </section>
+
+  <!-- PRE-BOOK TICKETS -->
+  <section class="carousel-section" id="prebook">
+    <div class="container">
+      <h2 class="section-heading">Pre-Book Tickets</h2>
+      <div class="poster-grid">
+        <div class="poster-card">
+          <div class="poster-thumb">
+            <img id="posterDoomsday" alt="Avengers: Doomsday">
+            <button class="poster-play-mini" onclick="openModal('trailerModal')" aria-label="Trailer">
+              <svg width="12" height="14" viewBox="0 0 18 20" fill="none"><path d="M2 1.8L16.2 10L2 18.2V1.8Z" fill="#04103A"/></svg>
+            </button>
+          </div>
+          <div class="poster-title">Avengers: Doomsday</div>
+          <div class="poster-status">From Mon 21 Dec</div>
+        </div>
+
+        <div class="poster-card">
+          <div class="poster-thumb">
+            <img id="posterDune" alt="Dune: Part Three">
+            <button class="poster-play-mini" onclick="openModal('trailerModal')" aria-label="Trailer">
+              <svg width="12" height="14" viewBox="0 0 18 20" fill="none"><path d="M2 1.8L16.2 10L2 18.2V1.8Z" fill="#04103A"/></svg>
+            </button>
+          </div>
+          <div class="poster-title">Dune: Part Three</div>
+          <div class="poster-status">From Mon 21 Dec</div>
+        </div>
+
+        <div class="poster-card">
+          <div class="poster-thumb">
+            <img id="posterJumanji" alt="Jumanji: Next Level">
+            <button class="poster-play-mini" onclick="openModal('trailerModal')" aria-label="Trailer">
+              <svg width="12" height="14" viewBox="0 0 18 20" fill="none"><path d="M2 1.8L16.2 10L2 18.2V1.8Z" fill="#04103A"/></svg>
+            </button>
+          </div>
+          <div class="poster-title">Jumanji: The Final Level</div>
+          <div class="poster-status">Pre-Book Now</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOW SHOWING -->
+  <section class="carousel-section" style="padding-bottom: 24px;">
+    <div class="container">
+      <h2 class="section-heading">Now Showing (Reopens 21 Dec)</h2>
+      <div class="poster-grid">
+        <div class="poster-card">
+          <div class="poster-thumb">
+            <img id="posterHunger" alt="The Hunger Games: Sunrise on the Reaping">
+            <button class="poster-play-mini" onclick="openModal('trailerModal')" aria-label="Trailer">
+              <svg width="12" height="14" viewBox="0 0 18 20" fill="none"><path d="M2 1.8L16.2 10L2 18.2V1.8Z" fill="#04103A"/></svg>
+            </button>
+          </div>
+          <div class="poster-title">The Hunger Games: Sunrise...</div>
+          <div class="poster-status">Reopens 21 Dec</div>
+        </div>
+
+        <div class="poster-card">
+          <div class="poster-thumb">
+            <img id="posterEbenezer" alt="Ebenezer">
+            <button class="poster-play-mini" onclick="openModal('trailerModal')" aria-label="Trailer">
+              <svg width="12" height="14" viewBox="0 0 18 20" fill="none"><path d="M2 1.8L16.2 10L2 18.2V1.8Z" fill="#04103A"/></svg>
+            </button>
+          </div>
+          <div class="poster-title">Ebenezer</div>
+          <div class="poster-status">Reopens 21 Dec</div>
+        </div>
+
+        <div class="poster-card">
+          <div class="poster-thumb">
+            <img id="posterFocker" alt="Focker-In-Law">
+            <button class="poster-play-mini" onclick="openModal('trailerModal')" aria-label="Trailer">
+              <svg width="12" height="14" viewBox="0 0 18 20" fill="none"><path d="M2 1.8L16.2 10L2 18.2V1.8Z" fill="#04103A"/></svg>
+            </button>
+          </div>
+          <div class="poster-title">Focker-In-Law</div>
+          <div class="poster-status">Reopens 21 Dec</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAVER MONDAYS -->
+  <section class="saver-section" id="saver">
+    <div class="container">
+      <h2 class="saver-title">Save on tickets in cinema</h2>
+      <p class="saver-copy">Every Monday with Saver Mondays! Valid on reopening day Monday 21 December.</p>
+      <button class="btn-learn-more" onclick="openModal('refundModal')">LEARN MORE</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <strong>SHOWCASE CINEMAS UK</strong> &bull; Showcase Cinema de Lux <span class="js-venue-name">Peterborough</span>
+      <div class="footer-links">
+        <a href="#top">Back to Top</a>
+        <a href="#venue">Cinema Details</a>
+        <a href="#prebook">What's On</a>
+        <a href="#saver">Insider Rewards</a>
+      </div>
+      <div>&copy; 2026 National Amusements (UK) Limited. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- REFUND / EXCHANGE MODAL -->
+  <div id="refundModal" class="modal-backdrop" onclick="if(event.target===this) closeModal('refundModal')">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div class="modal-title">Dec 14-20 Booking Support</div>
+        <button class="close-x" onclick="closeModal('refundModal')">&times;</button>
+      </div>
+      <p style="font-size:13px; color:#DCE3FF; margin-bottom:12px;">
+        We sincerely apologise for the disruption caused by our urgent auditorium &amp; projection upgrade at <strong>Showcase Cinema de Lux <span class="js-venue-name">Peterborough</span></strong> (14-20 Dec 2026). Enter your booking reference below to transfer to Monday 21 December or request an instant full refund.
+      </p>
+      <div class="form-group">
+        <label>Booking Reference Number</label>
+        <input type="text" class="form-input" placeholder="e.g. SC-PB-84920" value="SC-PB-84920">
+      </div>
+      <div class="form-group">
+        <label>Preferred Option</label>
+        <select class="form-input">
+          <option>Transfer to Mon 21 Dec Reopening (XPlus 3D)</option>
+          <option>Full 100% Refund to Original Payment Method</option>
+          <option>Transfer to Showcase Leicester / Nottingham</option>
+        </select>
+      </div>
+      <button class="btn-cyan-full" onclick="document.getElementById('refundStatus').classList.add('show')">Submit Request</button>
+      <div id="refundStatus" class="status-msg">
+        Request confirmed! Confirmation and your complimentary regular popcorn voucher have been sent to your email.
+      </div>
+    </div>
+  </div>
+
+  <!-- BOOKING PREVIEW MODAL -->
+  <div id="bookingModal" class="modal-backdrop" onclick="if(event.target===this) closeModal('bookingModal')">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div class="modal-title">Avengers: Doomsday</div>
+        <button class="close-x" onclick="closeModal('bookingModal')">&times;</button>
+      </div>
+      <p style="font-size:14px; margin-bottom:12px;">
+        <strong>Venue:</strong> Showcase Cinema de Lux <span class="js-venue-name">Peterborough</span><br>
+        <strong>Date:</strong> Monday 21 December 2026 (Reopening Day)<br>
+        <strong>Session:</strong> <span id="selectedSessionText">15:00 &bull; XPlus 3D</span>
+      </p>
+      <div class="form-group">
+        <label>Ticket Quantity (Saver Monday Insider Rate: &pound;8.99)</label>
+        <select class="form-input">
+          <option>2x Insider Saver Tickets (&pound;17.98)</option>
+          <option>1x Insider Saver Ticket (&pound;8.99)</option>
+          <option>4x Family Ticket (&pound;30.00)</option>
+        </select>
+      </div>
+      <button class="btn-cyan-full" onclick="document.getElementById('bookingStatus').classList.add('show')">Reserve Reopening Seats</button>
+      <div id="bookingStatus" class="status-msg">
+        Seats held for 10 minutes! Showcase Peterborough reopens Monday 21 December 2026.
+      </div>
+    </div>
+  </div>
+
+  <!-- TRAILER MODAL -->
+  <div id="trailerModal" class="modal-backdrop" onclick="if(event.target===this) closeModal('trailerModal')">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div class="modal-title">Avengers: Doomsday &mdash; Official Teaser</div>
+        <button class="close-x" onclick="closeModal('trailerModal')">&times;</button>
+      </div>
+      <div style="background:#050B07; border:1px solid rgba(255,255,255,0.2); border-radius:10px; padding:26px 16px; text-align:center; margin-bottom:12px;">
+        <div style="font-size:11px; letter-spacing:0.18em; color:#7CE0FF; text-transform:uppercase; margin-bottom:6px;">MARVEL STUDIOS</div>
+        <div style="font-size:22px; font-weight:900; letter-spacing:0.06em; margin-bottom:8px;">AVENGERS: DOOMSDAY</div>
+        <div style="font-size:13px; color:#DCE3FF;">In XPlus 3D &amp; Dolby Atmos at Showcase Peterborough from Monday 21 December 2026.</div>
+      </div>
+      <button class="btn-cyan-full" onclick="closeModal('trailerModal')">Close Preview</button>
+    </div>
+  </div>
+
+  <!-- MENU & OPTIONAL IMAGE SWAP MODAL -->
+  <div id="menuModal" class="modal-backdrop" onclick="if(event.target===this) closeModal('menuModal')">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div class="modal-title">Showcase Cinemas Menu</div>
+        <button class="close-x" onclick="closeModal('menuModal')">&times;</button>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:10px; font-size:15px; font-weight:700;">
+        <a href="#top" onclick="closeModal('menuModal')">What's On</a>
+        <a href="#prebook" onclick="closeModal('menuModal')">Coming Soon</a>
+        <a href="#venue" onclick="closeModal('menuModal')">Cinema Details &amp; Directions</a>
+        <a href="#saver" onclick="closeModal('menuModal')">Insider &amp; Saver Mondays</a>
+        <hr style="border-color:rgba(255,255,255,0.15); margin:6px 0;">
+        <label style="font-size:12px; color:#9FE3FF; cursor:pointer;">
+          Optional: Upload custom Avengers image from gallery
+          <input type="file" accept="image/*" onchange="swapHeroImage(event)" style="display:block; margin-top:6px; font-size:12px;">
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEARCH MODAL -->
+  <div id="searchModal" class="modal-backdrop" onclick="if(event.target===this) closeModal('searchModal')">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div class="modal-title">Search Showcase Peterborough</div>
+        <button class="close-x" onclick="closeModal('searchModal')">&times;</button>
+      </div>
+      <input type="text" class="form-input" value="Avengers: Doomsday" placeholder="Search films, actors...">
+      <p style="font-size:12px; color:#DCE3FF; margin-top:10px;">
+        <strong>1 Result:</strong> Avengers: Doomsday (12A) &mdash; Reopening screenings from Monday 21 December 2026.
+      </p>
+    </div>
+  </div>
+
+<script>
+  const VENUES = {
+    Peterborough: { address: "Mallory Road, Boon Gate<br>Peterborough, England PE1 5AU", phone: "0173 3555636" },
+    Leicester: { address: "Highcross, 5 St Peter's Square<br>Leicester, England LE1 4SD", phone: "0116 242 2800" },
+    Nottingham: { address: "Redfield Way, Lenton<br>Nottingham, England NG7 2UW", phone: "0115 986 2505" },
+    Bluewater: { address: "Bluewater Parkway, Greenhithe<br>Kent, England DA9 9ST", phone: "0871 220 1000" },
+    Derby: { address: "Forestreet, Intu Derby<br>Derby, England DE1 2AZ", phone: "01332 229060" },
+    Leeds: { address: "Gelderd Road, Birstall<br>Leeds, England WF17 9TB", phone: "01924 420071" }
+  };
+
+  document.getElementById("cinemaSelector").addEventListener("change", function(e) {
+    const city = e.target.value;
+    document.querySelectorAll(".js-venue-name").forEach(el => el.textContent = city);
+    if (VENUES[city]) {
+      document.getElementById("venueAddress").innerHTML = VENUES[city].address;
+      document.getElementById("venuePhone").textContent = VENUES[city].phone;
+    }
+  });
+
+  function toggleClosureDetails() {
+    document.getElementById("closureDetails").classList.toggle("open");
+  }
+  function openModal(id) {
+    document.getElementById(id).classList.add("active");
+  }
+  function closeModal(id) {
+    document.getElementById(id).classList.remove("active");
+  }
+  function openBooking(time, format) {
+    document.getElementById("selectedSessionText").textContent = time + " \u2022 " + format;
+    document.getElementById("bookingStatus").classList.remove("show");
+    openModal("bookingModal");
+  }
+  function swapHeroImage(e) {
+    const file = e.target.files && e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = function(evt) {
+      document.getElementById("avengersHeroImg").src = evt.target.result;
+      document.getElementById("posterDoomsday").src = evt.target.result;
+      closeModal("menuModal");
+    };
+    reader.readAsDataURL(file);
+  }
+
+  function createTitleCardDataURI(w, h, opts) {
+    const c = document.createElement("canvas");
+    c.width = w;
+    c.height = h;
+    const ctx = c.getContext("2d");
+
+    const bg = ctx.createRadialGradient(w * 0.5, h * 0.44, w * 0.05, w * 0.5, h * 0.5, w * 0.85);
+    bg.addColorStop(0, opts.c1);
+    bg.addColorStop(0.55, opts.c2);
+    bg.addColorStop(1, opts.c3);
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, w, h);
+
+    if (opts.ring) {
+      ctx.save();
+      ctx.strokeStyle = "rgba(180, 225, 195, 0.16)";
+      ctx.lineWidth = Math.max(4, w * 0.014);
+      ctx.beginPath();
+      ctx.arc(w * 0.5, h * 0.47, Math.min(w, h) * 0.27, 0, Math.PI * 2);
+      ctx.stroke();
+
+      ctx.lineWidth = Math.max(8, w * 0.025);
+      ctx.beginPath();
+      ctx.moveTo(w * 0.34, h * 0.72);
+      ctx.lineTo(w * 0.52, h * 0.22);
+      ctx.lineTo(w * 0.64, h * 0.72);
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    const vig = ctx.createLinearGradient(0, 0, 0, h);
+    vig.addColorStop(0, "rgba(0,0,0,0.42)");
+    vig.addColorStop(0.5, "rgba(0,0,0,0.08)");
+    vig.addColorStop(1, "rgba(0,0,0,0.72)");
+    ctx.fillStyle = vig;
+    ctx.fillRect(0, 0, w, h);
+
+    ctx.textAlign = "center";
+    if (opts.studio) {
+      ctx.fillStyle = "rgba(255,255,255,0.85)";
+      ctx.font = "800 " + Math.round(w * 0.024) + "px Arial, sans-serif";
+      ctx.fillText(opts.studio, w * 0.5, h * 0.38);
+    }
+
+    const titleGrad = ctx.createLinearGradient(0, h * 0.42, 0, h * 0.58);
+    titleGrad.addColorStop(0, "#FFFFFF");
+    titleGrad.addColorStop(0.5, "#DCE8E0");
+    titleGrad.addColorStop(1, "#8FA898");
+    ctx.fillStyle = titleGrad;
+    ctx.font = "900 " + Math.round(w * opts.titleScale) + "px Georgia, serif";
+    ctx.fillText(opts.title, w * 0.5, h * 0.49);
+
+    if (opts.subtitle) {
+      ctx.fillStyle = opts.accent || "#9FE3B8";
+      ctx.font = "800 " + Math.round(w * opts.subScale) + "px Arial, sans-serif";
+      ctx.fillText(opts.subtitle, w * 0.5, h * 0.57);
+    }
+
+    ctx.fillStyle = "rgba(255,255,255,0.75)";
+    ctx.font = "700 " + Math.round(w * 0.022) + "px Arial, sans-serif";
+    ctx.fillText(opts.footer, w * 0.5, h * 0.88);
+
+    return c.toDataURL("image/jpeg", 0.92);
+  }
+
+  window.addEventListener("DOMContentLoaded", function() {
+    document.getElementById("avengersHeroImg").src = createTitleCardDataURI(800, 600, {
+      c1: "#1D422B", c2: "#0B1D12", c3: "#030805",
+      ring: true,
+      studio: "MARVEL STUDIOS",
+      title: "AVENGERS",
+      titleScale: 0.088,
+      subtitle: "D O O M S D A Y",
+      subScale: 0.044,
+      accent: "#A8E6BE",
+      footer: "EXPERIENCE IT IN XPLUS 3D  \u2022  DECEMBER 2026"
+    });
+
+    document.getElementById("posterDoomsday").src = createTitleCardDataURI(400, 600, {
+      c1: "#1F472E", c2: "#0B1E13", c3: "#030704",
+      ring: true,
+      studio: "MARVEL STUDIOS",
+      title: "AVENGERS",
+      titleScale: 0.11,
+      subtitle: "DOOMSDAY",
+      subScale: 0.065,
+      accent: "#A8E6BE",
+      footer: "DECEMBER 2026"
+    });
+
+    document.getElementById("posterDune").src = createTitleCardDataURI(400, 600, {
+      c1: "#F4E4B8", c2: "#D8B878", c3: "#8E6D3B",
+      ring: false,
+      studio: "A DENIS VILLENEUVE FILM",
+      title: "D U N E",
+      titleScale: 0.13,
+      subtitle: "PART THREE",
+      subScale: 0.052,
+      accent: "#2C1E0F",
+      footer: "ONLY IN CINEMAS"
+    });
+
+    document.getElementById("posterJumanji").src = createTitleCardDataURI(400, 600, {
+      c1: "#2E5A27", c2: "#193616", c3: "#0B1A09",
+      ring: false,
+      studio: "COLUMBIA PICTURES",
+      title: "JUMANJI",
+      titleScale: 0.12,
+      subtitle: "THE FINAL LEVEL",
+      subScale: 0.05,
+      accent: "#F5C842",
+      footer: "PRE-BOOK NOW"
+    });
+
+    document.getElementById("posterHunger").src = createTitleCardDataURI(400, 600, {
+      c1: "#7B3F1D", c2: "#3E1E0E", c3: "#170A04",
+      ring: false,
+      studio: "LIONSGATE",
+      title: "SUNRISE",
+      titleScale: 0.12,
+      subtitle: "ON THE REAPING",
+      subScale: 0.052,
+      accent: "#FFB347",
+      footer: "THE HUNGER GAMES"
+    });
+
+    document.getElementById("posterEbenezer").src = createTitleCardDataURI(400, 600, {
+      c1: "#5E1919", c2: "#2B0B0B", c3: "#0F0303",
+      ring: false,
+      studio: "PREPARE TO BE GHOSTED",
+      title: "EBENEZER",
+      titleScale: 0.11,
+      subtitle: "A CHRISTMAS CAROL",
+      subScale: 0.046,
+      accent: "#FF6B6B",
+      footer: "IN CINEMAS NOW"
+    });
+
+    document.getElementById("posterFocker").src = createTitleCardDataURI(400, 600, {
+      c1: "#8C1D24", c2: "#4A0E12", c3: "#1E0507",
+      ring: false,
+      studio: "UNIVERSAL PICTURES",
+      title: "FOCKER",
+      titleScale: 0.125,
+      subtitle: "IN-LAW",
+      subScale: 0.075,
+      accent: "#FFD166",
+      footer: "IN CINEMAS NOW"
+    });
+  });
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Showcase Cinema de Lux Peterborough | Showcase Cinemas UK</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --sc-black: #000000;
+    --sc-navy: #0D106B;
+    --sc-cobalt: #161BB8;
+    --sc-cobalt-mid: #121799;
+    --sc-cyan: #12A8E0;
+    --sc-cyan-hover: #2BBDF2;
+    --sc-alert-red: #B80028;
+    --sc-alert-dark: #4A0014;
+    --sc-gold: #F5B800;
+    --sc-orange-12a: #E87400;
+    --sc-white: #FFFFFF;
+    --sc-muted: #B8C4F0;
+    --sc-border: rgba(255,255,255,0.18);
+  }
+  html, body {
+    background-color: var(--sc-navy);
+    color: var(--sc-white);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+  /* TOP UTILITY BAR */
+  .top-utility {
+    background: var(--sc-black);
+    padding: 8px 16px 0 16px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+  .cinema-select-wrap {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+  }
+  .cinema-select {
+    appearance: none;
+    background: transparent;
+    color: var(--sc-white);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border: none;
+    padding: 4px 18px 4px 6px;
+    cursor: pointer;
+    outline: none;
+  }
+  .cinema-select option {
+    background: #0B0E2E;
+    color: #FFFFFF;
+  }
+  .select-chevron {
+    position: absolute;
+    right: 4px;
+    pointer-events: none;
+    width: 10px;
+    height: 10px;
+  }
+
+  /* MAIN BLACK HEADER */
+  .main-header {
+    background: var(--sc-black);
+    padding: 10px 16px 14px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  .header-inner {
+    max-width: 1160px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .brand-logo {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 1;
+    min-width: 0;
+  }
+  .brand-logo svg {
+    width: 158px;
+    max-width: 42vw;
+    height: auto;
+    display: block;
+  }
+  .desktop-nav {
+    display: none;
+    align-items: center;
+    gap: 24px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .desktop-nav a:hover { color: var(--sc-cyan); }
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+  }
+  .icon-btn {
+    width: 34px;
+    height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+  }
+  .icon-btn:hover { background: rgba(255,255,255,0.1); }
+  .insider-badge {
+    background: linear-gradient(105deg, #27AE60 0%, #6FCF97 55%, #16A085 100%);
+    color: #FFFFFF;
+    font-weight: 900;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    padding: 5px 10px;
+    border-radius: 3px;
+    transform: skewX(-6deg);
+    box-shadow: 0 2px 8px rgba(39, 174, 96, 0.35);
+    display: inline-block;
+    white-space: nowrap;
+  }
+  .insider-badge span {
+    display: inline-block;
+    transform: skewX(6deg);
+  }
+
+  /* CLOSURE ALERT BANNER */
+  .closure-banner {
+    background: linear-gradient(135deg, #6B001D 0%, #9E0028 50%, #3E0012 100%);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.22);
+    padding: 18px 16px 20px 16px;
+  }
+  .container {
+    max-width: 1160px;
+    margin: 0 auto;
+  }
+  .alert-pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .alert-tag {
+    background: #FF1E4D;
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .alert-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #FFFFFF;
+  }
+  .alert-dates {
+    background: rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #FFE380;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+  .closure-title {
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 8px;
+  }
+  .closure-copy {
+    font-size: 14px;
+    color: #F5F7FF;
+    line-height: 1.5;
+    max-width: 820px;
+    margin-bottom: 14px;
+  }
+  .closure-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .btn-white {
+    background: #FFFFFF;
+    color: #7A001E;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 10px 16px;
+    border-radius: 6px;
+  }
+  .btn-white:hover { background: #F0F3FF; }
+  .btn-outline-light {
+    background: rgba(0,0,0,0.28);
+    border: 1px solid rgba(255,255,255,0.45);
